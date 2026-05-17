@@ -2,3 +2,9 @@ pandas
 scikit-learn
 sentence-transformers
 torch
+fastapi
+uvicorn
+pydantic
+requests
+python-dotenv
+PyPDF2

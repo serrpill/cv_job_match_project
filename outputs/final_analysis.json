@@ -1,127 +1,375 @@
 [
     {
-        "genel_uyum_skoru": 0.68,
-        "guclu_yonler": [
-            "SaaS ve Kurumsal Yazılım Satışında Geniş Deneyim: Aday, SaaS, kurumsal yazılım ve mobil teknoloji satışında 7 yıllık başarılı bir geçmişe ve yüksek gelir hedeflerini aşma becerisine sahiptir.",
-            "Stratejik Ortaklıklar ve Kanal Satış Yönetimi: Büyük kurumsal müşterilerle (Verizon, Wal-Mart, HBO vb.) stratejik iş ortaklıkları kurma, kanal satış programları geliştirme ve bayi ekosistemleriyle çalışma konusunda yetkindir.",
-            "Pazar Penetrasyonu ve İş Büyümesi: Yeni pazarlara girme, pazar payını artırma (%90'a varan penetrasyon) ve uluslararası pazarlara genişleme konusunda somut başarılar sergilemiştir.",
-            "Girişimci Ruh ve Stratejik Düşünme: İş geliştirme, pazara giriş stratejisi, iş zekası ve veri analizi konularındaki stratejik yaklaşımı ve girişimci ruhuyla öne çıkmaktadır.",
-            "Müşteri İlişkileri ve Hesap Yönetimi: Müşteri sadakatini ve hesap başına geliri artırma becerisiyle kurumsal hesap yönetiminde güçlüdür.",
-            "Üretkenlik ve İçerik Yönetimi Araçlarına Yakınlık: Mobil içerik yönetim sistemleri (CMS) ve iş zekası yazılımları deneyimi, Google Workspace'in üretkenlik ve işbirliği odağıyla uyumludur."
+        "score": 78,
+        "missing_tech": [
+            {
+                "text": "Google Workspace Ürün ve Çözümleri Bilgisi",
+                "severity": "critical",
+                "topic": "Google Workspace"
+            },
+            {
+                "text": "Google Cloud Ekosistemi ve Altyapı Çözümleri Deneyimi",
+                "severity": "warning",
+                "topic": "Google Cloud"
+            }
         ],
-        "eksik_yetkinlikler": [
-            "Google Ürünleri Odaklı Bilgi/Deneyim: CV'de Google Workspace, Google Cloud veya diğer Google araçlarına özel bir deneyim veya tutku belirtilmemiştir.",
-            "Çapraz Fonksiyonel/Matris Ortamda Çalışma Vurgusu: Karmaşık projelerde işbirliği ima edilse de, iç kaynakları koordine etme ve çapraz fonksiyonel bir ortamda sonuç üretme becerisi açıkça vurgulanmamıştır.",
-            "Kamu Sektörü (Okullar/Devlet Kurumları) Deneyimi: İş ilanında belirtilen kamu sektörü müşterileriyle (okullar, devlet kurumları) ilgili spesifik bir deneyimden bahsedilmemiştir."
+        "missing_industry": [
+            {
+                "text": "Eğitim ve Kamu Sektörü Satış Deneyimi",
+                "severity": "warning",
+                "topic": "Sektör"
+            }
         ],
-        "gelistirme_onerileri": [
-            "Google Eko-sistemi Bilgisini Geliştirme: Adayın SaaS ve kurumsal yazılım deneyimini Google Workspace ve Google Cloud ürünleriyle nasıl ilişkilendirebileceğini öğrenmesi ve bu platformlara olan ilgisini vurgulaması önerilir.",
-            "Çapraz Fonksiyonel İşbirliği Örneklerini Belirginleştirme: Geçmiş projelerde farklı departmanlarla (ürün, pazarlama, mühendislik) nasıl işbirliği yaptığını ve iç kaynakları nasıl yönettiğini gösteren somut örnekler sunması faydalı olacaktır.",
-            "Stratejik Bölgesel Planlama Becerisini Vurgulama: Geçmiş başarılarını, bir bölge veya pazar için belirli bir stratejiyi nasıl planladığı, uyguladığı ve yönettiği çerçevesinde sunarak bu yetkinliğini daha net hale getirmesi."
+        "missing_soft": [],
+        "roadmap_items": [
+            "İş ilanındaki Google Workspace ürün ve çözümleri beklentisini karşılamak için, CV'nizde mobil içerik yönetim sistemi (CMS) ve iş zekası yazılımlarındaki deneyiminizin, Google Workspace gibi modern üretkenlik ve işbirliği araçları ile nasıl bir paralellik gösterdiğini ve bu tür ürünlerin kurumsal dönüşümdeki rolüne dair vizyonunuzu daha net vurgulamalısınız.",
+            "Google Cloud'un genel altyapı, platform ve dikey endüstri çözümleri sunma yaklaşımına olan hakimiyetinizi ve bu ekosistemde nasıl değer yaratabileceğinize dair stratejik düşüncelerinizi CV'nizde belirtmeniz faydalı olacaktır.",
+            "Satış döngüsü yönetiminde, özellikle büyük kurumsal anlaşmalarda (enterprise accounts) ve uzun soluklu iş ortaklıklarında (strategic business partnerships) uyguladığınız stratejileri ve bu stratejilerin Google Cloud'un iş modeliyle nasıl uyum sağladığını örneklerle açıklamalısınız."
+        ],
+        "semantic_matches": [
+            {
+                "concept": "Stratejik İş Geliştirme ve Satış",
+                "context": "strategic business development executive entrepreneurial and strategic sales and business development executive with a 7 year track record of exceeding 500 000 month in revenues and continuous advancement in selling enterprise software and distributing mobile technology strategic achievements include 90 and 83 market penetration with two software startups"
+            },
+            {
+                "concept": "SaaS ve Kurumsal Hesap Yönetimi",
+                "context": "strengths strategic saas sales go to market strategy sales operations relationship management enterprise software channel sales strategic partnerships business intelligence data analytics ... captured 90 market share of the mobile content management system saas market within the direct to consumer marketing vertical"
+            },
+            {
+                "concept": "Kanal Satışları ve İş Ortaklığı Yönetimi",
+                "context": "developed distribution channels with auto dealerships and implement inbound marketing programs ... secured the 1 dealership selling electric vehicles in canada as a reseller ... created partnerships with telecom carriers ... grew market share from 0 to 83 within 2 years by closing deals with 9 of the 11 largest cell phone carriers in north america ... strengthened channel partnerships by signing licensing deals with hbo nfl the simpsons ufc and ncaa with preferred distribution rights"
+            },
+            {
+                "concept": "Pazar Geliştirme ve Büyüme Stratejisi",
+                "context": "brought company from 0 to 250 000 month within 10 months ... grew market share from 0 to 83 within 2 years ... achieved sales quota every month from 20 000 month in 2005 to 500 000 month by 2008 ... augmented revenue by 200 000 month by leading aggressive expansion into international markets accounting for 40 of global revenue and 65 of global ebitda"
+            },
+            {
+                "concept": "Müzakere ve Anlaşma Kapatma",
+                "context": "Led negotiations for 3m year verizon wireless contract in a six month sales cycle with negotiation centered on securing an exclusivity clause"
+            },
+            {
+                "concept": "Müşteri İlişkileri ve Hesap Büyütme",
+                "context": "improved customer loyalty by 35 by optimizing promotional messaging around kpis such as conversion rates and customer loyalty boosted revenue per account 40 by developing channel sales program with promotional schedules for each account"
+            },
+            {
+                "concept": "Stratejik ve Analitik Düşünme Becerileri",
+                "context": "designed sales forecasting software product and collaborated on business intelligence software leveraging a foundation in economics and experience with statistical forecasting"
+            }
         ],
         "candidate_name": "35673335.pdf"
     },
     {
-        "genel_uyum_skoru": 0.67,
-        "guclu_yonler": [
-            "14 yıllık satış ve iş geliştirme tecrübesi, kurumsal hesap yönetimi konusunda güçlü deneyim.",
-            "Stratejik iş ortaklıkları kurma ve geliştirme konusunda yetkinlik ve geçmiş başarılar.",
-            "Bölge iş stratejilerini planlama, sunma ve yürütme becerisi, 'Territory Sales Experience' becerisinde belirtilmiştir.",
-            "İlişki kurma, geliştirme ve sonuç odaklı çalışma yeteneği, 'Building Relationships' ve 'Delivering Results' ile uyumlu.",
-            "Mevcut müşteri tabanında çapraz satış ve üst satış fırsatlarını belirleme konusunda deneyim ('crosspromoting and uppromoting opportunities').",
-            "Mükemmel hesap yönetimi, yazılı ve sözlü iletişim becerileri, stratejik ve analitik düşünme yetkinlikleri.",
-            "CRM sistemleri deneyimi, müşteri memnuniyeti ve pazarlama becerileri."
+        "score": 60,
+        "missing_tech": [
+            {
+                "text": "SaaS veya bulut tabanlı üretkenlik araçları (örn: Google Workspace) satış deneyimi",
+                "severity": "critical",
+                "topic": "SaaS/Cloud Teknoloji"
+            },
+            {
+                "text": "Google Cloud ekosistemi ve ürünleri hakkında derinlemesine bilgi ve deneyim",
+                "severity": "critical",
+                "topic": "Google Cloud Ürünleri"
+            },
+            {
+                "text": "Dijital dönüşüm ve kurumsal yazılım çözümlerinin teknik ve iş değeri entegrasyonu deneyimi",
+                "severity": "critical",
+                "topic": "Dijital Dönüşüm"
+            },
+            {
+                "text": "Yapay zeka, makine öğrenimi gibi Google'ın 'cutting-edge technology'lerini anlama ve pazarlama yeteneği",
+                "severity": "warning",
+                "topic": "İleri Teknoloji"
+            }
         ],
-        "eksik_yetkinlikler": [
-            "SaaS veya üretkenlik araçları (Google Workspace gibi) deneyimi eksikliği, adayın geçmişi daha çok HVAC, inşaat ve mekanik sistemler üzerinedir.",
-            "İş tanımında belirtilen 'reseller ecosystem' (bayi ekosistemi) ile çalışma deneyimi açıkça belirtilmemiştir.",
-            "Çapraz fonksiyonlu (cross-functional) ve matris yapılı bir ortamda çalışma deneyimi açıkça vurgulanmamıştır.",
-            "Google ürünlerine (Google Workspace, Google Cloud) yönelik spesifik bilgi, tutku veya deneyim eksikliği.",
-            "Dijital dönüşüm odaklı çözümler sunma deneyimi, adayın geçmişi fiziksel altyapı çözümlerine yöneliktir."
+        "missing_industry": [
+            {
+                "text": "Teknoloji sektöründe (özellikle SaaS/Cloud) kurumsal müşteri yönetimi deneyimi",
+                "severity": "critical",
+                "topic": "Teknoloji Sektörü"
+            },
+            {
+                "text": "HVAC, inşaat ve mekanik taahhüt sektörü dışındaki iş modelleri ve pazar dinamikleri deneyimi",
+                "severity": "warning",
+                "topic": "Sektör Çeşitliliği"
+            }
         ],
-        "gelistirme_onerileri": [
-            "SaaS ve bulut tabanlı üretkenlik araçları (özellikle Google Workspace ve Google Cloud) hakkında eğitim ve sertifikasyonlar alarak teknoloji bilgisini güçlendirmek.",
-            "Teknoloji bayi ekosistemleriyle çalışma ve işbirliği yapma fırsatlarını araştırmak ve bu alandaki deneyimlerini artırmak.",
-            "Geleneksel satış deneyimlerini, teknoloji satışına nasıl adapte edebileceğini ve dijital dönüşüm projelerindeki rolünü daha net bir şekilde ifade etmek.",
-            "Mevcut CRM ve diğer dijital satış araçları deneyimlerini, yeni nesil SaaS platformlarına uyum yeteneğini vurgulayarak sunmak.",
-            "Satış döngüleri, iş ortaklığı modelleri ve müşteri dönüşüm yolculukları hakkında teknoloji sektörüne özgü bilgiler edinmek için ağ oluşturmak ve sektör etkinliklerine katılmak."
+        "missing_soft": [
+            {
+                "text": "Yazılım ürünlerinin 'yenilikçi gücünü' ve 'sihrini' anlatma ve müşteri tutkusunu tetikleme becerisi (donanım odaklı geçmişten yazılım odaklıya geçiş)",
+                "severity": "warning",
+                "topic": "Ürün Tutkusu ve Vizyonu"
+            },
+            {
+                "text": "Çapraz fonksiyonlu ve matris yapılı büyük ölçekli teknoloji organizasyonlarında sonuç odaklı çalışma deneyimi",
+                "severity": "warning",
+                "topic": "Organizasyonel Yapı"
+            },
+            {
+                "text": "Mevcut yazılım abonelik tabanında çapraz ve üst satış (cross-sell/upsell) fırsatlarını belirleme ve uygulama stratejileri",
+                "severity": "warning",
+                "topic": "Satış Stratejisi Spesifikasyonu"
+            }
+        ],
+        "roadmap_items": [
+            "İş ilanındaki 'SaaS veya üretkenlik araçları işinde deneyim' beklentisini karşılamak için CV'nize geçmişte yazılım odaklı satış projeleriniz, teknoloji ürünleriyle (donanım da olsa yazılım entegrasyonu veya dijitalleşme bileşeni olan) çalışma veya müşterilerin operasyonel verimliliğini artıran dijital dönüşüm inisiyatiflerindeki rolünüzü gösteren deneyimlerinizi eklemelisiniz. HVAC çözümlerinizin müşterilerin dijital altyapılarıyla nasıl etkileşime girdiğini veya veri analizi gibi yazılım tabanlı faydalar sağladığını vurgulayabilirsiniz.",
+            "İş ilanındaki 'Google Workspace gibi Google araçlarıyla çalışma' beklentisini karşılamak için, geçmişte benzer bulut tabanlı üretkenlik veya işbirliği yazılımları satışı veya kullanımı konusunda herhangi bir deneyiminiz varsa bunu belirginleştirmelisiniz. Eğer doğrudan deneyiminiz yoksa, bu alandaki öğrenme isteğinizi, hızlı adaptasyon yeteneğinizi ve kişisel ilgi alanlarınızı vurgulamanız önemlidir.",
+            "İş ilanındaki 'bir bayi ekosistemiyle çalışma' becerisini daha açıkça vurgulamak için, mevcut 'iş ortağı ilişkilerini geliştirme' deneyimlerinizi nasıl genişlettiğinizi veya çok kanallı satış yaklaşımlarınızı nasıl uyguladığınızı örneklerle açıklamalısınız. Siemens ve Carrier'daki 'account executives ile işbirliği' ve 'müşteri odaklı yönlendirme sistemleri oluşturma' örneklerinizi bu bağlamda detaylandırabilirsiniz.",
+            "İş ilanındaki 'çapraz fonksiyonlu, matris bir ortamda sonuç verme' becerisini göstermek için, farklı departmanlar (örn: ürün geliştirme, mühendislik, pazarlama) ile birlikte çalışarak büyük projeleri tamamladığınız somut örnekleri ekleyebilirsiniz. Mevcut 'tasarım mühendisleriyle etkileşim' ve 'dahili kaynakları koordine etme' deneyimlerinizi bu beceriyi destekleyecek şekilde genişletebilirsiniz.",
+            "İş ilanındaki 'dijital dönüşüm' ve 'kurumsal düzeyde çözümlerin' sunumu beklentisini karşılamak için, geçmiş projelerinizde müşterilerin iş süreçlerini teknoloji ile nasıl dönüştürdüğünüze dair örnekleri daha fazla vurgulamalısınız. Mevcut donanım odaklı başarılarınızı, sunduğunuz çözümlerin müşteri verimliliğini, işbirliğini veya operasyonel zekayı nasıl artırdığına odaklanarak yazılım/dijital faydalarla ilişkilendirmeye çalışmalısınız."
+        ],
+        "semantic_matches": [
+            {
+                "concept": "Kurumsal Müşteri Yönetimi",
+                "context": "14 years being successful at acquiring expanding and managing key health care accounts in the hvac construction industry"
+            },
+            {
+                "concept": "Stratejik İş Ortaklıkları Kurma",
+                "context": "well versed in building strategic partnerships through persuasion negotiation and personal presence"
+            },
+            {
+                "concept": "Bölge İş Stratejisi Planlama ve Yürütme",
+                "context": "Developed growth plans by identifying key clients key targets and priority service lines"
+            },
+            {
+                "concept": "Çözüm Odaklı ve Danışmanlık Satış Teknikleri",
+                "context": "consultative sales techniques"
+            },
+            {
+                "concept": "Müşteri İlişkileri Geliştirme ve Yönetimi",
+                "context": "demonstrated passion for building relationships cultivating partnerships and growing business"
+            },
+            {
+                "concept": "Etkili Yazılı ve Sözlü İletişim Becerileri",
+                "context": "excellent communicator strong proposal writer"
+            },
+            {
+                "concept": "CRM Sistem Deneyimi",
+                "context": "crm system experience"
+            },
+            {
+                "concept": "Bütçe Yönetimi ve Performans Raporlama",
+                "context": "Managed budget forecasting goal setting and performance reporting for all accounts in crm delivered performance updates quarterly business reviews and planning meetings"
+            },
+            {
+                "concept": "Pazar Geliştirme ve Yeni Hesap Oluşturma",
+                "context": "Generated new accounts by implementing effective networking and content marketing strategies"
+            },
+            {
+                "concept": "Çapraz Fonksiyonlu İşbirliği",
+                "context": "collaborated with account executives to penetrate new accounts identify potential customers and coordinate product demonstrations"
+            },
+            {
+                "concept": "Proaktif Satış Yaklaşımı (Soğuk Arama Dahil)",
+                "context": "cold calling adept generated new sales opportunities through direct and telephone selling and emails"
+            },
+            {
+                "concept": "Satış Yöntem ve Program Geliştirme",
+                "context": "new program and promotion implementation devised a technique for introducing the sales concept and the carrier product line to customers by serving as the product specialist and educator"
+            }
         ],
         "candidate_name": "26425074.pdf"
     },
     {
-        "genel_uyum_skoru": 0.67,
-        "guclu_yonler": [
-            "İş geliştirme ve yazılım satışında (iş sigortası ve Xerox yazılımları) geniş deneyime sahip olması, özellikle ulusal düzeyde satış ekiplerini yönetme ve müşteri ilişkileri geliştirmede yetkin olması.",
-            "Kurumsal hesap yönetimi, stratejik iş ortaklıkları kurma ve müşteri ihtiyaçlarını değerlendirme konusunda kanıtlanmış bir geçmişe sahip olması.",
-            "Proje yönetimi, ekip liderliği, stratejik planlama ve uygulama becerileri, büyük ölçekli projeleri yönetme ve bütçeleme konusunda güçlü yetkinliklere sahip olması.",
-            "Mükemmel sözlü iletişim, müzakere ve müşteri odaklı çözüm sunma becerilerine sahip olması.",
-            "Pazar analizi, pazar tahmini ve risk yönetimi süreçleri konularında analitik düşünme ve uygulama deneyimi olması (örn. Six Sigma).",
-            "İşletme Yönetimi alanında doktora (DBA) ve MBA derecelerine sahip olmasıyla güçlü bir akademik temele sahip olması."
+        "score": 65,
+        "missing_tech": [
+            {
+                "text": "Modern bulut tabanlı SaaS (Software as a Service) ürünleri satışı deneyimi. Özellikle Google Workspace veya benzeri modern üretkenlik araçları ile ilgili spesifik bir deneyim belirtilmemiştir.",
+                "severity": "critical",
+                "topic": "SaaS/Cloud Productivity"
+            },
+            {
+                "text": "Google Cloud Platform (GCP) veya diğer büyük bulut platformlarına (AWS, Azure) aşinalık veya satış deneyimi.",
+                "severity": "critical",
+                "topic": "Cloud Platform"
+            },
+            {
+                "text": "Kurumsal düzeyde dijital dönüşüm çözümlerinin satışına yönelik spesifik deneyim.",
+                "severity": "warning",
+                "topic": "Digital Transformation"
+            }
         ],
-        "eksik_yetkinlikler": [
-            "Modern SaaS (Hizmet Olarak Yazılım) modelleri ve Google Workspace, Google Cloud gibi bulut tabanlı üretkenlik araçları veya benzeri entegre çözümlerle ilgili doğrudan ve güncel deneyimin CV'de açıkça belirtilmemesi.",
-            "İş ilanında belirtilen 'iş ortağı ekosistemiyle çalışma' ve 'mevcut müşteri tabanında çapraz ve yukarı satış fırsatlarını belirleme' konularında spesifik deneyim veya örneklerin eksikliği.",
-            "Google ürünleri (Workspace, Chrome, Arama) ve Google'ın yenilikçi gücünü savunma konusundaki tutku veya deneyimin CV metninde yansıtılmaması."
+        "missing_industry": [
+            {
+                "text": "Teknoloji SaaS endüstrisinde, özellikle üretkenlik ve işbirliği araçları alanında doğrudan ve derinlemesine sektörel deneyim.",
+                "severity": "critical",
+                "topic": "SaaS Industry"
+            },
+            {
+                "text": "Yeniden satış (reseller) ekosistemleri üzerinden iş geliştirme ve satış yapma deneyimi.",
+                "severity": "warning",
+                "topic": "Reseller Ecosystem"
+            }
         ],
-        "gelistirme_onerileri": [
-            "Google Workspace ve Google Cloud platformları hakkında detaylı bilgi edinerek veya ilgili sertifikalar alarak bu alandaki yetkinliğini güçlendirmesi.",
-            "Geçmiş yazılım satış deneyimlerini, modern SaaS ve bulut tabanlı üretkenlik çözümleri bağlamında nasıl uygulanabileceğini vurgulayacak şekilde yeniden formüle etmesi.",
-            "Müşterilerle ve iş ortaklarıyla stratejik ortaklıklar kurma, çapraz ve yukarı satış fırsatlarını belirleme konusundaki yetkinliklerini gösteren somut örnekler ve başarı hikayeleri geliştirmesi.",
-            "Mülakatlarda Google ürünlerine olan ilgisini ve bu ürünlerin kurumların dijital dönüşümüne nasıl katkı sağlayabileceğine dair vizyonunu net bir şekilde ifade etmesi."
+        "missing_soft": [
+            {
+                "text": "Mevcut müşteri tabanında çapraz satış (cross-promoting) ve üst satış (up-promoting) fırsatlarını belirleme ve uygulama konusunda somut örnekler.",
+                "severity": "warning",
+                "topic": "Sales Strategy"
+            }
+        ],
+        "roadmap_items": [
+            "CV'nizdeki 'software sales nationally' ifadesini, modern bulut tabanlı SaaS veya üretkenlik araçları satışındaki deneyimlerinizi vurgulayacak şekilde detaylandırmalısınız.",
+            "Mevcut veya önceki rollerinizde bulut hizmetleri veya modern üretkenlik araçlarıyla (örneğin Google Workspace benzeri) ilgili yaptığınız satış veya iş geliştirme çalışmalarına dair örnekler eklemelisiniz.",
+            "Kurumsal müşterilere yönelik satış döngülerini (sales cycles) nasıl yönettiğinizi, özellikle bulut çözümleri bağlamında daha fazla detaylandırmalısınız.",
+            "Eğer varsa, bir bayi (reseller) ekosistemiyle nasıl çalıştığınıza veya bu tür iş ortaklıklarını nasıl yönettiğinize dair deneyimlerinizi belirtmelisiniz.",
+            "Çapraz satış (cross-sell) ve üst satış (upsell) fırsatlarını nasıl belirleyip değerlendirdiğinize dair başarı hikayeleri eklemelisiniz."
+        ],
+        "semantic_matches": [
+            {
+                "concept": "İş Geliştirme ve Satış",
+                "context": "highly ambitious in business development with background in sales and marketing; sales direct sales team with software sales nationally; client focused sales representative with 8 years of providing solutions to customers; manage and develop business relations with insurance marketplace clients"
+            },
+            {
+                "concept": "Kurumsal Müşteri Yönetimi",
+                "context": "manage and develop business relations with insurance marketplace clients; built the confidence and trust of major companies in xerox software and support; experienced professional with strong leadership and relationship building skills"
+            },
+            {
+                "concept": "Stratejik Ortaklıklar",
+                "context": "manage and develop business relations; relationship building skills; strategize with partners to increase account and territory business growth (JD'de belirtilen beklenen beceri ile eşleşme potansiyeli)"
+            },
+            {
+                "concept": "Proje Yönetimi",
+                "context": "solid experience managing all levels of large scale projects including budgeting and administration; lead project management for complete life cycle of software build and customization; implemented a core process for project management; managed projects and support teams"
+            },
+            {
+                "concept": "Ekip Liderliği",
+                "context": "team leadership; sales direct sales team; directed a team of 15"
+            },
+            {
+                "concept": "Stratejik ve Analitik Düşünme",
+                "context": "expertise in market analysis forecasting and client needs assessments; development of strategies to meet them; quality engineering analyst; doctor of business administration management d b a; master of business administration m b a"
+            },
+            {
+                "concept": "İletişim Becerileri",
+                "context": "dynamic communicator who consistently exceeds goals and company expectations; strong verbal communication"
+            },
+            {
+                "concept": "Bütçeleme ve Finansal Yönetim",
+                "context": "including budgeting and administration; budgeting and finance; budget of 2m; cost saving to company of 500,000"
+            },
+            {
+                "concept": "Çapraz Fonksiyonel Ortamda Çalışma",
+                "context": "coordinate internal resources; managed projects and support teams; directed a team of 15 (bu deneyimler, çapraz fonksiyonel bir ortamda iş birliği yeteneğini gösterir)"
+            },
+            {
+                "concept": "Müşteri Odaklılık",
+                "context": "client focused sales representative; consult clients to assess technology requirements; astute assessment of client needs; raising customer satisfaction ratings from not happy to extremely happy; customer focused strategy that consistently achieved error free completion"
+            }
         ],
         "candidate_name": "27213082.pdf"
     },
     {
-        "genel_uyum_skoru": 0.67,
-        "guclu_yonler": [
-            "İş geliştirme, satış programları, pazarlama ve promosyon faaliyetlerinde kapsamlı deneyim, 'Satış Uzmanı' rolü ve büyüme stratejileri ile uyumlu.",
-            "Stratejik iş ortaklıkları kurma ve ulusal markalar/tedarikçilerle işbirliği yapma becerisi, iş ilanındaki 'kurumsal müşterilerle stratejik iş ortaklıkları kurma' gerekliliğini karşılıyor.",
-            "Müşteri ilişkileri yönetimi, müşteri memnuniyeti ve sadakat programları geliştirme konularında deneyim, iş ilanındaki 'müşteri için doğru olanı yapma' ilkesiyle örtüşüyor.",
-            "Liderlik, ekip yönetimi, eğitim ve koçluk deneyimi, çapraz fonksiyonlu ve matris yapılı bir ortamda çalışma yeteneğini destekliyor.",
-            "Bütçeleme, mali yönetim, maliyet kontrolü ve kar analizi becerileri, iş büyümesini yönetme ve karlılığı artırma sorumlulukları için değerli.",
-            "Karmaşık sorunlara 'kutunun dışında' çözümler bulma ve stratejik düşünme yeteneği, iş ilanının gerektirdiği analitik ve stratejik düşünme becerileriyle uyumlu.",
-            "Lisans derecesi, iş ilanında belirtilen minimum eğitim gereksinimini karşılamaktadır."
+        "score": 15,
+        "missing_tech": [
+            {
+                "text": "SaaS (Software as a Service) ürünleri bilgisi ve deneyimi (Örn: Google Workspace, Google Cloud)",
+                "severity": "critical",
+                "topic": "SaaS"
+            },
+            {
+                "text": "Dijital dönüşüm çözümleri ve bu çözümlerin işletmelere uygulanması deneyimi",
+                "severity": "critical",
+                "topic": "Digital Transformation"
+            },
+            {
+                "text": "Kurumsal düzeyde teknoloji çözümlerinin satış veya iş geliştirme bağlamında anlaşılması",
+                "severity": "critical",
+                "topic": "Enterprise Solutions"
+            }
         ],
-        "eksik_yetkinlikler": [
-            "SaaS (Hizmet Olarak Yazılım), bulut bilişim veya üretkenlik araçları (Google Workspace gibi) alanında doğrudan ve spesifik deneyim eksikliği.",
-            "Teknoloji bağlamında kurumsal hesap yönetimi ve uzun satış döngüleri konusunda belirgin deneyim bulunmaması, CV'deki deneyim daha çok geleneksel perakende ve hizmet sektöründe yoğunlaşmıştır.",
-            "Teknoloji reseller ekosisteminde (VAR'lar, SI'lar vb.) çalışma veya bu tür bir iş modeliyle iş ölçeklendirme deneyiminin belirtilmemesi.",
-            "Google Workspace ürünleri, Google Cloud veya genel olarak Google'ın teknoloji çözümlerine dair derinlemesine bilgi veya deneyim eksikliği.",
-            "Mevcut SaaS müşteri tabanında çapraz satış (cross-selling) ve üst satış (up-selling) fırsatlarını belirlemeye yönelik spesifik deneyimin olmaması."
+        "missing_industry": [
+            {
+                "text": "SaaS endüstrisi ve iş modelleri deneyimi",
+                "severity": "critical",
+                "topic": "SaaS"
+            },
+            {
+                "text": "B2B kurumsal satış ve satış döngüleri yönetimi deneyimi",
+                "severity": "critical",
+                "topic": "B2B Sales"
+            },
+            {
+                "text": "İş ortağı (reseller ecosystem) yönetimi ve kanal satış stratejileri deneyimi",
+                "severity": "critical",
+                "topic": "Channel Sales"
+            },
+            {
+                "text": "Pazar ve bölge bazında iş büyümesi stratejileri geliştirme deneyimi",
+                "severity": "critical",
+                "topic": "Market Strategy"
+            }
         ],
-        "gelistirme_onerileri": [
-            "SaaS pazarı, bulut bilişim ve Google Workspace gibi üretkenlik araçları hakkında bilgi edinmek için çevrimiçi kurslara katılmak veya sertifikasyon programlarına (örn. Google Cloud Sales Credential) dahil olmak.",
-            "B2B teknoloji satışları veya iş ortaklığı geliştirme alanında, küçük ölçekli projeler veya danışmanlık gibi yollarla deneyim kazanmaya çalışmak.",
-            "Geçmişteki iş geliştirme, ortaklık kurma ve müşteri yönetimi deneyimlerini, teknoloji satışları ve bulut çözümleri bağlamında nasıl uygulanabileceğini vurgulayarak CV'sini ve mülakat anlatısını yeniden düzenlemek.",
-            "Teknoloji ve SaaS sektöründeki profesyonellerle ağ kurarak endüstri içgörüleri edinmek ve potansiyel fırsatları keşfetmek.",
-            "Dijital dönüşüm, teknoloji ile operasyonel verimlilik sağlama veya inovasyonu teşvik etme gibi kavramları, geçmiş başarılarıyla ilişkilendirerek vurgulamak."
+        "missing_soft": [
+            {
+                "text": "Stratejik iş ortaklıkları kurma ve geliştirme (satış odaklı)",
+                "severity": "critical",
+                "topic": "Partnership"
+            },
+            {
+                "text": "Bölge iş stratejisi (territory business strategy) planlama, sunum ve yürütme becerisi",
+                "severity": "critical",
+                "topic": "Sales Strategy"
+            },
+            {
+                "text": "Proaktif satış hattı (pipeline) oluşturma ve yönetme",
+                "severity": "critical",
+                "topic": "Sales Management"
+            },
+            {
+                "text": "Mevcut hesap tabanında çapraz satış (cross-sell) ve yukarı satış (up-sell) fırsatlarını belirleme yeteneği",
+                "severity": "critical",
+                "topic": "Sales Growth"
+            },
+            {
+                "text": "Müşteri odaklı inovasyon çözümleri sunma ve ürünleri savunma becerisi",
+                "severity": "critical",
+                "topic": "Customer Advocacy"
+            },
+            {
+                "text": "Çapraz fonksiyonlu ve matris bir ortamda sonuç odaklı ilişki yönetimi",
+                "severity": "critical",
+                "topic": "Collaboration"
+            },
+            {
+                "text": "Girişimci ruh ve işi büyütme motivasyonu (entrepreneurial mindset)",
+                "severity": "critical",
+                "topic": "Entrepreneurship"
+            }
         ],
-        "candidate_name": "13080868.pdf"
-    },
-    {
-        "genel_uyum_skoru": 0.67,
-        "guclu_yonler": [
-            "Müşteri Odaklılık ve Hizmet Bilinci (CV'deki müşteri hizmetleri ve sorgu yönetimi deneyimi)",
-            "İletişim ve Yazışma Becerileri (Hem yazılı hem de sözlü iletişim yeteneği)",
-            "Karar Verme ve Analitik Yargı Yeteneği (Muhasebe ve finans süreçlerindeki karar mekanizmaları)",
-            "Organizasyon ve Detay Odaklılık (Finansal süreç yönetimi ve raporlama deneyimi)",
-            "Genel İş Yönetimi ve Süreç Takibi (Muhasebe ve yönetimsel görevlerdeki yetkinlik)",
-            "Profesyonel Deneyim ve Sorumluluk Bilinci (10 yıllık iş deneyimi)"
+        "roadmap_items": [
+            "İş ilanındaki 'SaaS veya üretkenlik araçları işinde deneyim' beklentisini karşılamak için CV'nize Google Workspace veya benzeri SaaS ürünlerinin satışında, iş geliştirmesinde ya da müşteri dönüşümünde edindiğiniz tecrübeleri açıkça eklemelisiniz.",
+            "İş ilanındaki 'kurumsal müşterilerle stratejik iş ortaklıkları kurma' ve 'kurumsal hesapları yönetme' beklentilerini karşılamak için B2B kurumsal satış, stratejik hesap yönetimi veya çözüm odaklı satış rollerindeki somut başarılarınızı vurgulamalısınız.",
+            "İş ilanındaki 'bölgesel iş stratejisi planlama, sunum yapma ve uygulama' becerisini göstermek için geçmişte satış stratejileri oluşturduğunuz, uyguladığınız, bir bölgenin büyümesinden sorumlu olduğunuz ve sonuçlarını rakamlarla ifade ettiğiniz projeleri eklemelisiniz.",
+            "İş ilanındaki 'çapraz ve yukarı satış fırsatlarını belirleme' yetkinliğini göstermek için mevcut müşteri tabanında büyüme fırsatlarını nasıl tespit ettiğinize, yeni ürün veya hizmetleri nasıl sunduğunuza ve gelir artışı sağladığınıza dair örnekler sunmalısınız.",
+            "İş ilanındaki 'çapraz fonksiyonlu, matris bir ortamda ilişki kurma ve sonuç verme' beklentisini karşılamak için farklı departmanlarla (Örn: ürün, mühendislik, pazarlama) veya iş ortaklarıyla (reseller) yürüttüğünüz, iş birliği yaparak somut sonuçlar elde ettiğiniz projeleri detaylandırmalısınız.",
+            "İş ilanındaki 'Google araçlarının yenilikçi gücünü savunma' ve 'müşterilere en iyi çözümleri sunma' beklentisini karşılamak için teknoloji ürünlerini pazarlama ve müşterilere faydalarını anlatma konusundaki yeteneklerinizi ve deneyimlerinizi belirtmelisiniz."
         ],
-        "eksik_yetkinlikler": [
-            "SaaS (Hizmet Olarak Yazılım) veya Üretkenlik Araçları Deneyimi",
-            "Kurumsal Hesap Yönetimi ve Satış Döngüsü Bilgisi",
-            "Stratejik İş Ortaklığı Geliştirme ve İş Ortağı Ekosistemi Yönetimi",
-            "Bölge İş Stratejisi Planlama ve Uygulama Yeteneği",
-            "Dijital Dönüşüm ve İnovasyon Odaklılık",
-            "Google Cloud/Workspace Ürün Bilgisi ve Tutkusu"
-        ],
-        "gelistirme_onerileri": [
-            "SaaS ve Bulut Teknolojileri (özellikle Google Workspace) üzerine kapsamlı eğitimler alarak ürün bilgisi ve sektör deneyimi kazanmalı.",
-            "Satış, Kurumsal Müşteri Yönetimi (Account Management) ve İş Geliştirme (Business Development) alanında sertifika programlarına veya atölye çalışmalarına katılmalı.",
-            "Stratejik Ortaklıklar kurma ve satış kanallarını yönetme konularında pratik deneyim kazanabileceği fırsatlar aramalı.",
-            "Pazarlama ve sunum becerilerini, özellikle teknoloji çözümlerinin değerini vurgulayacak şekilde geliştirmeli.",
-            "Dijital dönüşüm ve teknoloji trendleri hakkında sektör yayınlarını ve kaynaklarını takip ederek vizyonunu genişletmeli."
+        "semantic_matches": [
+            {
+                "concept": "Analitik Düşünme Becerileri",
+                "context": "extracting details of expenditure assets and liability from accounting system in order to analyze and verify accuracy and validity"
+            },
+            {
+                "concept": "İletişim Becerileri",
+                "context": "communicating any discrepancies to supervisors"
+            },
+            {
+                "concept": "Karar Verme Becerileri",
+                "context": "good judgment and decision making skills"
+            },
+            {
+                "concept": "İlişki Kurma",
+                "context": "frequent interaction with unit supervisors administrative officer and staff including personnel from government ministries"
+            },
+            {
+                "concept": "Müşteri Odaklılık",
+                "context": "good sense of customer care"
+            },
+            {
+                "concept": "Rehberlik/Eğitim Verme",
+                "context": "providing guidance and training to colleagues as required"
+            }
         ],
         "candidate_name": "22465498.pdf"
     }
