@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Match Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="dynamic_engine.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+    <script>pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js';</script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-brain highlight-text"></i>
+            <span>Semantic Gap <strong>Analysis Engine</strong></span>
+        </div>
+        <div class="live-status">
+            <span class="live-dot"></span> SEMANTIC LIVE MODE
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <!-- STEP 1: Inputs -->
+        <section class="panel" id="input-panel">
+            <div class="panel-header">
+                <h2>1. Veri Girişi ve Anlamsal İşleme</h2>
+                <p class="subtitle">Vektörel uzay algoritmalarını simüle eden kavramsal analiz motoru.</p>
+            </div>
+            
+            <div class="split-view">
+                <div class="input-col">
+                    <h3>Aday Özgeçmişi (CV)</h3>
+                    <div class="upload-zone" id="pdf-drop-zone">
+                        <input type="file" id="pdf-file" accept=".pdf" style="display: none;">
+                        <i class="fas fa-file-pdf"></i>
+                        <p>PDF Yükle (Sürükle veya Tıkla)</p>
+                    </div>
+                    <div class="live-edit-wrapper" id="cv-edit-wrapper">
+                        <textarea id="cv-text" placeholder="Veya CV metninizi doğrudan buraya yapıştırın... (Canlı skor güncellemesi için burayı düzenleyebilirsiniz)"></textarea>
+                    </div>
+                </div>
+
+                <div class="input-col">
+                    <h3>İş İlanı (Job Description)</h3>
+                    <textarea id="job-text" placeholder="İş ilanı metnini buraya yapıştırın..."></textarea>
+                </div>
+            </div>
+
+            <div class="center-btn">
+                <button id="btn-analyze" class="btn-primary"><i class="fas fa-layer-group"></i> Anlamsal Analizi Başlat</button>
+            </div>
+        </section>
+
+        <!-- STEP 2: Semantic Results (Hidden initially) -->
+        <section class="panel" id="results-panel" style="display: none;">
+            
+            <div class="results-top">
+                <div class="score-card">
+                    <div class="score-circle" id="score-circle">
+                        <span id="score-val">%0</span>
+                    </div>
+                    <div class="score-info">
+                        <h3>Kavramsal Eşleşme Skoru</h3>
+                        <p id="score-rationale" class="rationale-text">Analiz ediliyor...</p>
+                    </div>
+                </div>
+
+                <div class="summary-card">
+                    <h3><i class="fas fa-align-left"></i> Anlamsal Özet (LLM Insights)</h3>
+                    <p id="semantic-summary">İki metnin ruhu inceleniyor...</p>
+                </div>
+            </div>
+
+            <!-- Contextual Analysis & Gaps -->
+            <div class="analysis-board">
+                
+                <div class="context-col">
+                    <div class="col-title"><i class="fas fa-search"></i> Bağlamsal Eşleşmeler (Contextual Highlighting)</div>
+                    <div class="context-box" id="context-box">
+                        <!-- JS populate -->
+                    </div>
+                </div>
+                
+                <div class="gaps-col">
+                    <div class="col-title"><i class="fas fa-exclamation-circle"></i> Kritik Eksikler (Gap Analysis)</div>
+                    <div class="missing-concepts" id="missing-concepts">
+                        <!-- JS populate -->
+                    </div>
+                    <div class="ai-tip-box" id="ai-tip-box">
+                        <i class="fas fa-lightbulb"></i>
+                        <p id="ai-tip-text">Eksik bir yetkinliğin üzerine gelerek optimizasyon ipuçlarını görüntüleyin.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="dynamic_engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Resume Matcher</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="semantic_matcher.css">
+    <!-- PDF.js for extraction -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+    <script>pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js';</script>
+</head>
+<body>
+
+    <!-- Minimalist Navbar -->
+    <nav class="apple-nav">
+        <div class="nav-content">
+            <div class="brand">
+                <i class="fas fa-layer-group"></i> Semantic Matcher
+            </div>
+            <div class="status">AI Engine Active</div>
+        </div>
+    </nav>
+
+    <!-- Rich Background -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <main class="container">
+        
+        <!-- INPUT STAGE -->
+        <section id="input-stage" class="stage-section active">
+            <div class="header-text">
+                <h1>Find the Perfect Match</h1>
+                <p>Upload a resume and paste the job description. Our semantic engine understands concepts, not just words.</p>
+            </div>
+
+            <div class="input-grid">
+                <div class="input-card glass-panel">
+                    <div class="card-header">
+                        <i class="fas fa-file-pdf"></i> Resume (CV)
+                    </div>
+                    
+                    <div class="upload-zone" id="pdf-drop-zone">
+                        <input type="file" id="pdf-file" accept=".pdf,.docx" style="display: none;">
+                        <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                        <p id="upload-text">Sürükle bırak veya <strong>Göz At</strong></p>
+                    </div>
+
+                    <textarea id="cv-input" placeholder="Extracted text will appear here. Or paste candidate's resume text directly..."></textarea>
+                </div>
+                
+                <div class="input-card glass-panel">
+                    <div class="card-header">
+                        <i class="fas fa-briefcase"></i> Job Description
+                    </div>
+                    <textarea id="job-input" placeholder="Paste the job description here..." style="height: 100%; min-height: 250px;"></textarea>
+                </div>
+            </div>
+
+            <div class="action-center">
+                <button id="btn-analyze" class="apple-btn">
+                    Start Semantic Analysis <i class="fas fa-magic"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- PIPELINE ANIMATION STAGE -->
+        <section id="pipeline-stage" class="stage-section" style="display: none;">
+            <div class="pipeline-container">
+                <div class="step-indicator" id="step-1">
+                    <div class="icon-circle"><i class="fas fa-search"></i></div>
+                    <h3>Text Extraction</h3>
+                    <p>Parsing documents & filtering noise...</p>
+                </div>
+                <div class="step-indicator" id="step-2">
+                    <div class="icon-circle"><i class="fas fa-vector-square"></i></div>
+                    <h3>Semantic Embedding</h3>
+                    <p>Converting concepts to vector space...</p>
+                    <div class="vector-animation">
+                        <div class="vec-cloud cv-cloud">CV</div>
+                        <div class="vec-cloud job-cloud">Job</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESULTS STAGE -->
+        <section id="results-stage" class="stage-section" style="display: none;">
+            
+            <div class="results-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+                <h2 style="margin-bottom: 0;">Analysis Complete</h2>
+                <button id="btn-restart" class="apple-btn-outline"><i class="fas fa-redo"></i> Yeni Analiz / Start Over</button>
+            </div>
+
+            <!-- Top Row: Score & Insights -->
+            <div class="dashboard-top">
+                <!-- Gauge Chart -->
+                <div class="glass-panel gauge-card">
+                    <h3>Match Score</h3>
+                    <div class="gauge-wrapper">
+                        <svg viewBox="0 0 100 50" class="gauge-svg">
+                            <path class="gauge-bg" d="M 10 50 A 40 40 0 0 1 90 50" />
+                            <path class="gauge-fill" id="gauge-fill" d="M 10 50 A 40 40 0 0 1 90 50" stroke-dasharray="125" stroke-dashoffset="125" />
+                        </svg>
+                        <div class="gauge-score" id="final-score">0%</div>
+                    </div>
+                </div>
+
+                <!-- Deep Insights -->
+                <div class="glass-panel insight-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3>Deep Insights: Neden Bu Skor?</h3>
+                        <p id="insight-text">Analiz ediliyor...</p>
+                    </div>
+                    <div id="critical-issues" style="display: none; margin-top: 15px; padding: 15px; background: rgba(255, 59, 48, 0.1); border-left: 4px solid var(--danger); border-radius: 8px;">
+                        <h4 style="color: var(--danger); margin-bottom: 8px; font-size: 0.95rem;">Skoru Düşüren Temel Etkenler:</h4>
+                        <ul id="critical-issues-list" style="margin-left: 20px; font-size: 0.9rem; color: var(--text-main);"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Middle Row: Semantic Matches -->
+            <div class="glass-panel matches-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                    <h3><i class="fas fa-check-circle" style="color: #34c759;"></i> Anlamsal Eşleşen Bloklar (Semantic Blocks)</h3>
+                    <span id="lang-badge" style="background: var(--apple-blue); color: white; padding: 4px 10px; border-radius: 12px; font-size: 0.8rem; font-weight: 600;">Dil Algılanıyor...</span>
+                </div>
+                <p class="desc">Aşağıdaki paragraflar, kelimeler aynı olmasa da ("Liderlik ettim" -> "Ekip Yönetimi") anlamsal olarak başarıyla eşleşmiştir.</p>
+                <div class="match-tags" id="match-tags" style="display: flex; flex-direction: column; gap: 15px;">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+            <!-- Bottom Row: Categorized Gaps -->
+            <div class="gaps-section glass-panel">
+                <h3><i class="fas fa-exclamation-triangle" style="color: #ff9500;"></i> Eksik Yetkinlikler (Gap Analysis)</h3>
+                <p class="desc">İlanın gerektirdiği ancak CV'de anlamsal karşılığı bulunmayan kavramlar.</p>
+                
+                <div class="gaps-grid">
+                    <!-- Teknik Beceriler -->
+                    <div class="gap-column">
+                        <h4>Teknik Beceriler</h4>
+                        <div class="gap-list" id="gap-tech"></div>
+                    </div>
+                    <!-- Sektörel Deneyim -->
+                    <div class="gap-column">
+                        <h4>Sektörel Deneyim</h4>
+                        <div class="gap-list" id="gap-industry"></div>
+                    </div>
+                    <!-- Yumuşak Beceriler -->
+                    <div class="gap-column">
+                        <h4>Yumuşak Beceriler</h4>
+                        <div class="gap-list" id="gap-soft"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Road to 100% Roadmap -->
+            <div class="gaps-section glass-panel" style="margin-top: 30px; background: rgba(0, 113, 227, 0.05); border: 1px solid rgba(0, 113, 227, 0.2);">
+                <h3><i class="fas fa-route" style="color: var(--apple-blue);"></i> '%100 Uyum' İçin Yol Haritası</h3>
+                <p class="desc" style="color: var(--text-main);">Mevcut CV'nizi iş ilanına %100 uyumlu hale getirmek için nokta atışı revizyon önerileri:</p>
+                <div id="roadmap-list" style="display: flex; flex-direction: column; gap: 15px;">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- AI Magic Write Modal -->
+    <div id="magic-modal" class="modal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3><i class="fas fa-magic" style="color:var(--apple-blue);"></i> AI Magic Write</h3>
+                <button class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p class="magic-desc">Generating professional resume draft for: <strong id="magic-topic"></strong></p>
+                <div class="magic-loader" id="magic-loader"></div>
+                <div class="magic-result" id="magic-result" style="display: none;"></div>
+            </div>
+            <div class="modal-footer" id="magic-footer" style="display: none;">
+                <button class="apple-btn-outline" id="btn-copy">Copy to Clipboard</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="semantic_matcher.js"></script>
+</body>
+</html>

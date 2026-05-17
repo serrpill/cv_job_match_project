@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV & Job Match & Optimization</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="optimizer.css">
+</head>
+<body>
+    <!-- Navbar & Theme Toggle -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-brain electric-text"></i>
+            <span>AI Match <strong>Optimizer</strong></span>
+        </div>
+        <button id="theme-toggle" class="theme-toggle">
+            <i class="fas fa-sun"></i>
+        </button>
+    </nav>
+
+    <div class="container">
+        
+        <!-- Yükleme Alanı (Hero Section) -->
+        <section id="upload-section" class="hero-section">
+            <div class="hero-text">
+                <h1>AI Destekli CV Optimizasyonu</h1>
+                <p>İş ilanına en uygun adayı bulun veya hayalinizdeki işe girmek için CV'nizi %100 uyumlu hale getirin.</p>
+            </div>
+            
+            <div class="upload-grid">
+                <!-- Sol: CV Yükleme -->
+                <div class="drop-zone" id="cv-drop-zone">
+                    <div class="drop-zone-content">
+                        <i class="fas fa-file-upload"></i>
+                        <h3>CV'nizi Yükleyin</h3>
+                        <p>Sürükle bırak veya <span>Gözat</span></p>
+                        <small>Desteklenen formatlar: PDF, DOCX</small>
+                    </div>
+                </div>
+
+                <!-- Sağ: İş İlanı -->
+                <div class="drop-zone" id="job-drop-zone">
+                    <div class="drop-zone-content">
+                        <i class="fas fa-briefcase"></i>
+                        <h3>İş İlanını Ekleyin</h3>
+                        <p>Metni yapıştırın veya <span>Dosya Yükle</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <button id="analyze-btn" class="analyze-btn">
+                <i class="fas fa-magic"></i> Eşleşmeyi Analiz Et
+            </button>
+        </section>
+
+        <!-- Loading / AI Processing Animasyonu -->
+        <section id="loading-section" class="loading-section" style="display: none;">
+            <div class="scanner">
+                <div class="scanner-laser"></div>
+            </div>
+            <h2 class="glitch-text">Yapay Zeka Analiz Ediyor...</h2>
+            <p>SentenceTransformer ve Gemini API kullanılarak semantik eşleştirme yapılıyor.</p>
+            <div class="loading-steps">
+                <div class="step active"><i class="fas fa-check-circle"></i> Vektörel Veriler Çıkarılıyor</div>
+                <div class="step active"><i class="fas fa-check-circle"></i> Kosinüs Benzerliği Hesaplanıyor</div>
+                <div class="step active"><i class="fas fa-check-circle"></i> Eksik Yetkinlikler Tespit Ediliyor</div>
+                <div class="step"><i class="fas fa-spinner fa-spin"></i> AI Geliştirme Önerileri Yazılıyor</div>
+            </div>
+        </section>
+
+        <!-- Analiz ve Skor Paneli (Sonuçlar) -->
+        <section id="results-section" class="results-section" style="display: none;">
+            
+            <div class="top-results">
+                <!-- Merkezi Skor Göstergesi -->
+                <div class="score-card surface-card">
+                    <div class="circular-chart" id="match-score-chart">
+                        <svg viewBox="0 0 36 36" class="circular-chart-svg">
+                            <path class="circle-bg"
+                                d="M18 2.0845
+                                a 15.9155 15.9155 0 0 1 0 31.831
+                                a 15.9155 15.9155 0 0 1 0 -31.831"
+                            />
+                            <path class="circle" id="score-circle-path"
+                                stroke-dasharray="0, 100"
+                                d="M18 2.0845
+                                a 15.9155 15.9155 0 0 1 0 31.831
+                                a 15.9155 15.9155 0 0 1 0 -31.831"
+                            />
+                            <text x="18" y="20.35" class="percentage" id="score-text">%0</text>
+                        </svg>
+                        <div class="score-label">Uyumlu</div>
+                    </div>
+                    <!-- Anlamsal Analiz Özeti -->
+                    <div class="semantic-badge">
+                        <i class="fas fa-network-wired"></i> Kosinüs Benzerliği: <strong id="cosine-score">0.684</strong>
+                    </div>
+                </div>
+
+                <!-- Güçlü ve Eksik Yönler Karşılaştırması -->
+                <div class="comparison-grid">
+                    <div class="comparison-card strengths surface-card">
+                        <div class="card-title">
+                            <i class="fas fa-check-circle"></i> Sahip Olduğunuz Yetkinlikler
+                        </div>
+                        <ul id="strengths-list" class="styled-list">
+                            <!-- JS ile dolacak -->
+                        </ul>
+                    </div>
+
+                    <div class="comparison-card weaknesses surface-card">
+                        <div class="card-title">
+                            <i class="fas fa-exclamation-circle"></i> Kritik Eksikler
+                        </div>
+                        <ul id="weaknesses-list" class="styled-list">
+                            <!-- JS ile dolacak -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Road to %100 -->
+            <div class="road-to-100 surface-card">
+                <div class="road-header">
+                    <h2><i class="fas fa-route electric-text"></i> Road to %100</h2>
+                    <p>Bu İlana %100 Uyum Sağlamak İçin CV'nizi Nasıl Güncellemelisiniz?</p>
+                </div>
+
+                <div class="todo-list" id="todo-list">
+                    <!-- JS ile dolacak -->
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- AI Writing Modal -->
+    <div id="ai-modal" class="modal">
+        <div class="modal-content surface-card">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-robot electric-text"></i>
+                <h2>AI Yazma Asistanı</h2>
+            </div>
+            <p class="modal-desc">Seçtiğiniz eksik yetkinlik için özgeçmişinize ekleyebileceğiniz öneri metni:</p>
+            <div class="ai-generated-text" id="ai-text-output">
+                <!-- AI text -->
+            </div>
+            <div class="modal-actions">
+                <button class="btn-copy" id="btn-copy-text"><i class="fas fa-copy"></i> Kopyala</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="optimizer.js"></script>
+</body>
+</html>

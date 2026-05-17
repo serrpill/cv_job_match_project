@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Recruitment Pipeline</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="pipeline.css">
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-project-diagram neon-blue-text"></i>
+            <span>AI Recruitment <strong>Pipeline</strong></span>
+        </div>
+        <div class="status-indicator">
+            <span class="pulse-dot"></span> System Ready
+        </div>
+    </nav>
+
+    <div class="pipeline-container">
+        
+        <!-- Timeline Line -->
+        <div class="timeline-line"></div>
+
+        <!-- STAGE 1: INPUT -->
+        <section class="stage active" id="stage-input">
+            <div class="stage-marker"><i class="fas fa-upload"></i></div>
+            <div class="stage-content">
+                <h2 class="stage-title">Veri Toplama</h2>
+                <p class="stage-desc">CV'nizi ve hedeflenen iş ilanını sisteme besleyin.</p>
+                
+                <div class="input-grid">
+                    <!-- Left: CV Upload -->
+                    <div class="upload-box" id="cv-upload">
+                        <input type="file" id="cv-file-input" accept=".pdf,.docx" style="display: none;">
+                        <i class="fas fa-file-pdf icon-large"></i>
+                        <h3 id="cv-upload-text">CV'nizi Yükleyin</h3>
+                        <p id="cv-upload-subtext">PDF veya DOCX formatında sürükleyip bırakın veya tıklayın</p>
+                    </div>
+                    
+                    <!-- Right: Job Description -->
+                    <div class="upload-box" id="job-upload">
+                        <i class="fas fa-file-alt icon-large"></i>
+                        <h3>İş İlanı Metni</h3>
+                        <textarea placeholder="İş ilanındaki aranan özellikleri buraya yapıştırın..." rows="4"></textarea>
+                    </div>
+                </div>
+                
+                <button id="start-pipeline-btn" class="neon-btn">
+                    <i class="fas fa-play"></i> Analizi Başlat
+                </button>
+            </div>
+        </section>
+
+        <!-- STAGE 2: EXTRACTION -->
+        <section class="stage" id="stage-extraction">
+            <div class="stage-marker"><i class="fas fa-file-code"></i></div>
+            <div class="stage-content">
+                <h2 class="stage-title">Dinamik Dönüştürme (Live Extraction)</h2>
+                <p class="stage-desc"><code>preprocess.py</code> > <code>extract_text_from_pdf()</code> çalıştırılıyor...</p>
+                
+                <div class="extraction-visuals">
+                    <div class="scanner-box">
+                        <i class="fas fa-file-pdf file-icon"></i>
+                        <div class="laser-beam"></div>
+                    </div>
+                    
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">extraction.log</span>
+                        </div>
+                        <div class="terminal-body" id="terminal-output">
+                            <!-- JS ile dolacak -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STAGE 3: VECTOR ANALYSIS -->
+        <section class="stage" id="stage-vector">
+            <div class="stage-marker"><i class="fas fa-project-diagram"></i></div>
+            <div class="stage-content">
+                <h2 class="stage-title">Vektörel Karşılaştırma Katmanı</h2>
+                <p class="stage-desc"><code>embedder.py</code> > <code>calculate_similarity()</code> çalıştırılıyor...</p>
+                
+                <div class="vector-visuals">
+                    <div class="cluster-container">
+                        <div class="cluster cv-cluster" id="cv-cluster">
+                            <i class="fas fa-user-circle"></i>
+                            <span>CV Vektörü</span>
+                        </div>
+                        <div class="similarity-line" id="sim-line">
+                            <span class="sim-text">Kosinüs Benzerliği Hesaplanıyor...</span>
+                        </div>
+                        <div class="cluster job-cluster" id="job-cluster">
+                            <i class="fas fa-briefcase"></i>
+                            <span>İlan Vektörü</span>
+                        </div>
+                    </div>
+                    
+                    <div class="circular-score-wrapper" id="vector-score-wrapper" style="opacity: 0; transform: scale(0.8);">
+                        <div class="circular-chart">
+                            <svg viewBox="0 0 36 36">
+                                <path class="circle-bg"
+                                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path class="circle" id="vector-circle-path"
+                                    stroke-dasharray="0, 100"
+                                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <text x="18" y="20.35" class="percentage" id="vector-score-text">%0</text>
+                            </svg>
+                        </div>
+                        <h3>Vektörel Eşleşme</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STAGE 4: DEEP INSIGHTS (LLM) -->
+        <section class="stage" id="stage-llm">
+            <div class="stage-marker"><i class="fas fa-brain"></i></div>
+            <div class="stage-content">
+                <h2 class="stage-title">Derinlemesine LLM Analizi</h2>
+                <p class="stage-desc"><code>llm_analyzer.py</code> > Gemini API ile anlamsal örtüşme analiz ediliyor...</p>
+                
+                <div class="llm-grid">
+                    <div class="insight-card info-card">
+                        <div class="card-icon"><i class="fas fa-info-circle"></i></div>
+                        <div>
+                            <h3>Neden Bu Skor?</h3>
+                            <p id="llm-reason">Aday, SaaS ve kurumsal yazılım satışında çok güçlü bir geçmişe sahip. Ancak ilanda belirtilen Google Workspace ekosistemi ve çapraz fonksiyonel takım çalışması konularında spesifik deneyimler CV'de yeterince öne çıkmıyor. Bu durum vektörel skoru sınırlandırıyor.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="insight-card success-card">
+                        <div class="card-icon"><i class="fas fa-check-double"></i></div>
+                        <div>
+                            <h3>Güçlü Eşleşmeler</h3>
+                            <div class="tags" id="strong-matches">
+                                <span class="tag">Kurumsal Satış (7 Yıl)</span>
+                                <span class="tag">Stratejik Ortaklıklar</span>
+                                <span class="tag">Pazar Penetrasyonu</span>
+                                <span class="tag">Hesap Yönetimi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STAGE 5: GAP ANALYSIS & OPTIMIZATION -->
+        <section class="stage" id="stage-optimization">
+            <div class="stage-marker"><i class="fas fa-chart-line"></i></div>
+            <div class="stage-content">
+                <div class="optimization-header">
+                    <h2 class="stage-title">%100 Uyum Optimizasyon Paneli</h2>
+                    <p class="stage-desc">Mevcut CV'nizi bu iş ilanına %100 uyumlu hale getirmek için yapmanız gerekenler.</p>
+                </div>
+                
+                <div class="gap-list" id="gap-list">
+                    <!-- Dinamik Öğeler JS'ten Gelecek -->
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- AI Writing Modal -->
+    <div id="ai-wizard-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-magic neon-blue-text"></i> Yazma Sihirbazı</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Gemini API CV'nize eklenebilecek profesyonel paragrafı oluşturuyor...</p>
+                <div class="shimmer-box" id="shimmer-loader"></div>
+                <div class="generated-draft" id="generated-draft" style="display: none;">
+                    <!-- Draft content -->
+                </div>
+            </div>
+            <div class="modal-footer" id="modal-footer" style="display: none;">
+                <button class="btn-secondary" id="btn-copy">
+                    <i class="fas fa-copy"></i> Kopyala
+                </button>
+                <button class="btn-primary" id="btn-apply">
+                    <i class="fas fa-check"></i> CV'ye Uygula
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="pipeline.js"></script>
+</body>
+</html>

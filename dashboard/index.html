@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İK Analiz Paneli - Aday Eşleştirme Raporu</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Sol Panel / Liderlik Tablosu -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="brand">
+                    <i class="fas fa-chart-pie logo-icon"></i>
+                    <h2>İK Analiz</h2>
+                </div>
+                <button class="btn-download" onclick="alert('PDF Raporu İndiriliyor...')">
+                    <i class="fas fa-file-pdf"></i> Tüm Adayları İndir (PDF)
+                </button>
+                <div class="leaderboard-title">
+                    <h3>Liderlik Tablosu</h3>
+                    <p>Aday Uyum Skorları</p>
+                </div>
+            </div>
+            
+            <div class="candidate-list" id="candidate-list">
+                <!-- Aday listesi JS ile dinamik olarak oluşturulacak -->
+                <div class="loading-state">
+                    <i class="fas fa-spinner fa-spin"></i> Veriler Yükleniyor...
+                </div>
+            </div>
+        </aside>
+
+        <!-- Ana Analiz Ekranı -->
+        <main class="main-content">
+            <header class="top-nav">
+                <h1>HR Analytics Dashboard</h1>
+                <div class="user-profile">
+                    <div class="avatar"><i class="fas fa-user-tie"></i></div>
+                    <span>İK Uzmanı</span>
+                </div>
+            </header>
+
+            <div class="content-area">
+                <div class="analysis-card" id="analysis-card" style="display: none;">
+                    
+                    <!-- Kart Üst Kısım -->
+                    <div class="card-header">
+                        <div class="candidate-info">
+                            <span class="badge">SaaS Sales Specialist</span>
+                            <h2 id="candidate-name" class="name-display">Aday İsmi</h2>
+                            <p class="subtitle">AI Eşleştirme Raporu</p>
+                        </div>
+                        <div class="score-container">
+                            <div class="circular-progress main-progress" id="main-score-progress">
+                                <div class="inner-circle">
+                                    <span class="progress-text" id="main-score-text">%0</span>
+                                </div>
+                            </div>
+                            <span class="score-label">Genel Uyum</span>
+                        </div>
+                    </div>
+
+                    <!-- Kart Orta Kısım (Sütunlar) -->
+                    <div class="card-body">
+                        <div class="grid-layout">
+                            <!-- Sol Sütun: Güçlü Yönler -->
+                            <div class="column strengths-col">
+                                <div class="column-header">
+                                    <div class="icon-box green">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <h3>Güçlü Yönler</h3>
+                                </div>
+                                <ul class="feature-list" id="strengths-list">
+                                    <!-- JS -->
+                                </ul>
+                            </div>
+
+                            <!-- Sağ Sütun: Eksik Yetkinlikler -->
+                            <div class="column weaknesses-col">
+                                <div class="column-header">
+                                    <div class="icon-box orange">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                    </div>
+                                    <h3>Eksik Yetkinlikler</h3>
+                                </div>
+                                <ul class="feature-list" id="weaknesses-list">
+                                    <!-- JS -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kart Alt Kısım (Yol Haritası) -->
+                    <div class="card-footer">
+                        <div class="roadmap-box">
+                            <div class="roadmap-header">
+                                <div class="icon-box navy">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <h3>Gelişim Yol Haritası & Tavsiye Mektubu</h3>
+                            </div>
+                            <div class="letter-content" id="roadmap-list">
+                                <!-- JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
